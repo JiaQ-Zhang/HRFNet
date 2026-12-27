@@ -1,0 +1,30 @@
+﻿Dimension,类别(中文),Class (English),Score interval,Leaves in dataset,Notes
+Color,橘黄,Orange Yellow,"[8, 10)",30,
+Color,柠檬黄,Lemon Yellow,"[6, 8)",204,
+Color,红棕,Reddish Brown,"[4, 6)",0,excluded (1 triplet)
+Color,微带青,Slightly Greenish,"[2, 4)",141,
+Color,杂色,Variegated,"[1, 2)",0,0 leaves
+Color,青黄,Greenish Yellow,"[0, 1)",0,0 leaves
+Maturity,成熟,Mature,"[8, 10)",30,
+Maturity,完熟,Fully Ripe,"[6, 8)",204,
+Maturity,尚熟,Nearly Ripe,"[4, 6)",24,
+Maturity,假熟,Underripe,"[2, 4)",120,
+Maturity,欠熟,Premature,"[0, 2)",0,0 leaves
+Structure,疏松,Loose,"[8, 10)",9,
+Structure,尚疏松,Relatively Loose,"[5, 8)",225,
+Structure,稍密,Slightly Compact,"[3, 5)",135,
+Structure,紧密,Compact,"[0, 3)",9,
+Leaf body,中等,Medium,"[8, 10)",0,0 leaves
+Leaf body,稍薄,Slightly Thin,"[6, 8)",219,
+Leaf body,稍厚,Slightly Thick,"[4, 6)",75,
+Leaf body,薄,Thin,"[2, 4)",84,
+Leaf body,厚,Thick,"[0, 2)",0,0 leaves
+Oil grade,多,High,"[8, 10)",0,excluded (1 triplet)
+Oil grade,有,Moderate,"[5, 8)",231,
+Oil grade,稍有,Slight,"[3, 5)",102,
+Oil grade,少,Low,"[0, 3)",42,
+Chroma,浓,High Saturation,"[8, 10)",18,48 leaves imputed by site-grade mean
+Chroma,强,Medium-High,"[6, 8)",207,48 leaves imputed by site-grade mean
+Chroma,中,Medium,"[4, 6)",15,48 leaves imputed by site-grade mean
+Chroma,弱,Medium-Low,"[2, 4)",138,48 leaves imputed by site-grade mean
+Chroma,淡,Low,"[0, 2)",0,0 leaves; 48 leaves imputed by site-grade mean
