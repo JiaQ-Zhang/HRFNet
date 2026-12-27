@@ -1,0 +1,23 @@
+﻿指标,数值,定义
+Overall OA,0.9648620261625132,6个任务测试集总正确数 / 总样本数
+Overall AA (task mean),0.963491109193298,6个任务 AA 的等权平均
+Overall AA (class mean),0.9648839045722928,所有任务所有类别 Recall 的等权平均
+Overall Kappa (global),0.9631035560096775,"把(任务,类别)作为全局标签后在合并预测上计算 Kappa"
+Overall Kappa (task mean),0.9474429314151305,6个任务 Kappa 的等权平均
+Overall micro P,0.9648620261625132,合并所有任务后的 micro precision（单标签=OA）
+Overall micro R,0.9648620261625132,合并所有任务后的 micro recall（单标签=OA）
+Overall micro F1,0.9648620261625132,合并所有任务后的 micro F1（单标签=OA）
+Overall macro P,0.964749880495883,所有任务所有类别 P 的等权平均
+Overall macro R,0.9648839045722928,所有任务所有类别 R 的等权平均
+Overall macro F1,0.9647396214310925,所有任务所有类别 F1 的等权平均
+Overall weighted P,0.9649503284937172,按各类 support 加权平均 P
+Overall weighted R,0.9648620261625132,按各类 support 加权平均 R
+Overall weighted F1,0.9648294536661823,按各类 support 加权平均 F1
+Task-mean macro P,0.9633394989524994,6个任务各自的 macro P 再等权平均
+Task-mean macro R,0.963491109193298,6个任务各自的 macro R 再等权平均
+Task-mean macro F1,0.9633300544687238,6个任务各自的 macro F1 再等权平均
+Task-mean ACC (OA),0.963486229791472,6个任务各自的 OA 再等权平均
+Class-mean P,0.964749880495883,所有任务所有类别 P 的等权平均
+Class-mean R,0.9648839045722928,所有任务所有类别 R 的等权平均
+Class-mean F1,0.9647396214310925,所有任务所有类别 F1 的等权平均
+Class-mean ACC,0.9648839045722928,所有类别 Recall 的等权平均
