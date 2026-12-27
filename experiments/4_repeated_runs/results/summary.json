@@ -1,0 +1,2022 @@
+[
+  {
+    "timestamp": "2026-11-23 21:59:11",
+    "target_column": "油分标签",
+    "run_name": "run_00",
+    "run_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00",
+    "status": "completed",
+    "best_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\best_model.pt",
+    "error": "",
+    "best_epoch": 72,
+    "best_metric_name": "val_macro_f1",
+    "best_metric_value": 0.9703601283121639,
+    "best_val_metrics": {
+      "accuracy": 0.9704077343421605,
+      "micro_precision": 0.9704077343421605,
+      "micro_recall": 0.9704077343421605,
+      "micro_f1": 0.9704077343421605,
+      "macro_precision": 0.9704271043198448,
+      "macro_recall": 0.9703348938643056,
+      "macro_f1": 0.9703601283121639,
+      "weighted_f1": 0.9704109629764456,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9867034621174109,
+          "recall": 0.9857142857142858,
+          "f1": 0.9862086258776329,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9675592173017508,
+          "recall": 0.9569646040234275,
+          "f1": 0.9622327486877481,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9570186335403726,
+          "recall": 0.9683257918552036,
+          "f1": 0.9626390103711109,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3933,
+          24,
+          33
+        ],
+        [
+          29,
+          3758,
+          140
+        ],
+        [
+          24,
+          102,
+          3852
+        ]
+      ],
+      "loss": 0.22171076380840718
+    },
+    "final_val_metrics": {
+      "accuracy": 0.9704077343421605,
+      "micro_precision": 0.9704077343421605,
+      "micro_recall": 0.9704077343421605,
+      "micro_f1": 0.9704077343421605,
+      "macro_precision": 0.9704271043198448,
+      "macro_recall": 0.9703348938643056,
+      "macro_f1": 0.9703601283121639,
+      "weighted_f1": 0.9704109629764456,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9867034621174109,
+          "recall": 0.9857142857142858,
+          "f1": 0.9862086258776329,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9675592173017508,
+          "recall": 0.9569646040234275,
+          "f1": 0.9622327486877481,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9570186335403726,
+          "recall": 0.9683257918552036,
+          "f1": 0.9626390103711109,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3933,
+          24,
+          33
+        ],
+        [
+          29,
+          3758,
+          140
+        ],
+        [
+          24,
+          102,
+          3852
+        ]
+      ],
+      "loss": 0.22171076380840718
+    },
+    "test_metrics": {
+      "accuracy": 0.9713121434392828,
+      "micro_precision": 0.9713121434392828,
+      "micro_recall": 0.9713121434392828,
+      "micro_f1": 0.9713121434392828,
+      "macro_precision": 0.9713767285678448,
+      "macro_recall": 0.9714565118976884,
+      "macro_f1": 0.9714073373957998,
+      "weighted_f1": 0.971297273394478,
+      "support": 6135,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9851778656126482,
+          "recall": 0.9890873015873016,
+          "f1": 0.9871287128712871,
+          "support": 2016
+        },
+        {
+          "class": "有",
+          "precision": 0.9679767103347889,
+          "recall": 0.9595959595959596,
+          "f1": 0.9637681159420289,
+          "support": 2079
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9609756097560975,
+          "recall": 0.9656862745098039,
+          "f1": 0.963325183374083,
+          "support": 2040
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1994,
+          9,
+          13
+        ],
+        [
+          17,
+          1995,
+          67
+        ],
+        [
+          13,
+          57,
+          1970
+        ]
+      ],
+      "loss": 0.19384193747579906
+    },
+    "best_val_accuracy": 0.9704077343421605,
+    "best_val_macro_f1": 0.9703601283121639,
+    "test_accuracy": 0.9713121434392828,
+    "test_macro_f1": 0.9714073373957998,
+    "test_loss": 0.19384193747579906,
+    "last_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\last_model.pt",
+    "history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\history.csv",
+    "batch_history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\batch_history.csv",
+    "config_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\config.json",
+    "environment_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\environment.json",
+    "dataset_info_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\dataset_info.json",
+    "model_summary_txt": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\model_summary.txt",
+    "training_log": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\training.log",
+    "val_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\val_metrics.json",
+    "test_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\test_metrics.json",
+    "plots_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots",
+    "plot_files": [
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots\\loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots\\accuracy.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots\\macro_f1.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots\\learning_rate.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots\\epoch_time.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots\\batch_loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots\\val_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots\\test_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots\\test_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots\\val_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots\\class_distribution.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_00\\plots\\training_dashboard.png"
+    ],
+    "epochs_run": 92,
+    "early_stopped": true,
+    "duration_sec": 262.352157831192,
+    "end_time": "2026-11-23 22:03:34"
+  },
+  {
+    "timestamp": "2026-11-23 22:03:35",
+    "target_column": "油分标签",
+    "run_name": "run_01",
+    "run_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01",
+    "status": "completed",
+    "best_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\best_model.pt",
+    "error": "",
+    "best_epoch": 60,
+    "best_metric_name": "val_macro_f1",
+    "best_metric_value": 0.9714580617045319,
+    "best_val_metrics": {
+      "accuracy": 0.971500630517024,
+      "micro_precision": 0.971500630517024,
+      "micro_recall": 0.971500630517024,
+      "micro_f1": 0.971500630517024,
+      "macro_precision": 0.9715520629046756,
+      "macro_recall": 0.9714280674032997,
+      "macro_f1": 0.9714580617045319,
+      "weighted_f1": 0.9714995425283537,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9849812265331664,
+          "recall": 0.9862155388471178,
+          "f1": 0.9855979962429555,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9723442750064616,
+          "recall": 0.957983193277311,
+          "f1": 0.9651103129810159,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9573306871743984,
+          "recall": 0.9700854700854701,
+          "f1": 0.9636658758896242,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3935,
+          20,
+          35
+        ],
+        [
+          28,
+          3762,
+          137
+        ],
+        [
+          32,
+          87,
+          3859
+        ]
+      ],
+      "loss": 0.19059635682885714
+    },
+    "final_val_metrics": {
+      "accuracy": 0.971500630517024,
+      "micro_precision": 0.971500630517024,
+      "micro_recall": 0.971500630517024,
+      "micro_f1": 0.971500630517024,
+      "macro_precision": 0.9715520629046756,
+      "macro_recall": 0.9714280674032997,
+      "macro_f1": 0.9714580617045319,
+      "weighted_f1": 0.9714995425283537,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9849812265331664,
+          "recall": 0.9862155388471178,
+          "f1": 0.9855979962429555,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9723442750064616,
+          "recall": 0.957983193277311,
+          "f1": 0.9651103129810159,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9573306871743984,
+          "recall": 0.9700854700854701,
+          "f1": 0.9636658758896242,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3935,
+          20,
+          35
+        ],
+        [
+          28,
+          3762,
+          137
+        ],
+        [
+          32,
+          87,
+          3859
+        ]
+      ],
+      "loss": 0.19059635682885714
+    },
+    "test_metrics": {
+      "accuracy": 0.9729421352893236,
+      "micro_precision": 0.9729421352893236,
+      "micro_recall": 0.9729421352893236,
+      "micro_f1": 0.9729421352893236,
+      "macro_precision": 0.9730316866687035,
+      "macro_recall": 0.9730701624083977,
+      "macro_f1": 0.9730433775338341,
+      "weighted_f1": 0.9729394855877805,
+      "support": 6135,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.987611496531219,
+          "recall": 0.9885912698412699,
+          "f1": 0.9881011403073873,
+          "support": 2016
+        },
+        {
+          "class": "有",
+          "precision": 0.9694767441860465,
+          "recall": 0.9624819624819625,
+          "f1": 0.9659666908037654,
+          "support": 2079
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9620068192888456,
+          "recall": 0.9681372549019608,
+          "f1": 0.9650623014903494,
+          "support": 2040
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1993,
+          11,
+          12
+        ],
+        [
+          12,
+          2001,
+          66
+        ],
+        [
+          13,
+          52,
+          1975
+        ]
+      ],
+      "loss": 0.18019398147484686
+    },
+    "best_val_accuracy": 0.971500630517024,
+    "best_val_macro_f1": 0.9714580617045319,
+    "test_accuracy": 0.9729421352893236,
+    "test_macro_f1": 0.9730433775338341,
+    "test_loss": 0.18019398147484686,
+    "last_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\last_model.pt",
+    "history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\history.csv",
+    "batch_history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\batch_history.csv",
+    "config_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\config.json",
+    "environment_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\environment.json",
+    "dataset_info_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\dataset_info.json",
+    "model_summary_txt": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\model_summary.txt",
+    "training_log": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\training.log",
+    "val_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\val_metrics.json",
+    "test_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\test_metrics.json",
+    "plots_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots",
+    "plot_files": [
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots\\loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots\\accuracy.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots\\macro_f1.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots\\learning_rate.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots\\epoch_time.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots\\batch_loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots\\val_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots\\test_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots\\test_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots\\val_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots\\class_distribution.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_01\\plots\\training_dashboard.png"
+    ],
+    "epochs_run": 80,
+    "early_stopped": true,
+    "duration_sec": 216.80892825126648,
+    "end_time": "2026-11-23 22:07:12"
+  },
+  {
+    "timestamp": "2026-11-23 22:07:13",
+    "target_column": "油分标签",
+    "run_name": "run_02",
+    "run_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02",
+    "status": "completed",
+    "best_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\best_model.pt",
+    "error": "",
+    "best_epoch": 62,
+    "best_metric_name": "val_macro_f1",
+    "best_metric_value": 0.9701055846314465,
+    "best_val_metrics": {
+      "accuracy": 0.9701555275325767,
+      "micro_precision": 0.9701555275325767,
+      "micro_recall": 0.9701555275325767,
+      "micro_f1": 0.9701555275325767,
+      "macro_precision": 0.9701137269862005,
+      "macro_recall": 0.9700999951773945,
+      "macro_f1": 0.9701055846314465,
+      "weighted_f1": 0.9701545787378201,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9872244488977956,
+          "recall": 0.987719298245614,
+          "f1": 0.9874718115760461,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9642401021711366,
+          "recall": 0.9612936083524318,
+          "f1": 0.9627646008671256,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.958876629889669,
+          "recall": 0.9612870789341378,
+          "f1": 0.9600803414511675,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3941,
+          13,
+          36
+        ],
+        [
+          24,
+          3775,
+          128
+        ],
+        [
+          27,
+          127,
+          3824
+        ]
+      ],
+      "loss": 0.21630620165074657
+    },
+    "final_val_metrics": {
+      "accuracy": 0.9701555275325767,
+      "micro_precision": 0.9701555275325767,
+      "micro_recall": 0.9701555275325767,
+      "micro_f1": 0.9701555275325767,
+      "macro_precision": 0.9701137269862005,
+      "macro_recall": 0.9700999951773945,
+      "macro_f1": 0.9701055846314465,
+      "weighted_f1": 0.9701545787378201,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9872244488977956,
+          "recall": 0.987719298245614,
+          "f1": 0.9874718115760461,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9642401021711366,
+          "recall": 0.9612936083524318,
+          "f1": 0.9627646008671256,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.958876629889669,
+          "recall": 0.9612870789341378,
+          "f1": 0.9600803414511675,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3941,
+          13,
+          36
+        ],
+        [
+          24,
+          3775,
+          128
+        ],
+        [
+          27,
+          127,
+          3824
+        ]
+      ],
+      "loss": 0.21630620165074657
+    },
+    "test_metrics": {
+      "accuracy": 0.9758761206193969,
+      "micro_precision": 0.9758761206193969,
+      "micro_recall": 0.9758761206193969,
+      "micro_f1": 0.9758761206193969,
+      "macro_precision": 0.9759709110524154,
+      "macro_recall": 0.9759569905403239,
+      "macro_f1": 0.9759623056555343,
+      "weighted_f1": 0.9758734826801967,
+      "support": 6135,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9890927119484383,
+          "recall": 0.9895833333333334,
+          "f1": 0.989337961815026,
+          "support": 2016
+        },
+        {
+          "class": "有",
+          "precision": 0.9688249400479616,
+          "recall": 0.9716209716209716,
+          "f1": 0.9702209414024976,
+          "support": 2079
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9699950811608461,
+          "recall": 0.9666666666666667,
+          "f1": 0.9683280137490793,
+          "support": 2040
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1995,
+          9,
+          12
+        ],
+        [
+          10,
+          2020,
+          49
+        ],
+        [
+          12,
+          56,
+          1972
+        ]
+      ],
+      "loss": 0.16624837376134805
+    },
+    "best_val_accuracy": 0.9701555275325767,
+    "best_val_macro_f1": 0.9701055846314465,
+    "test_accuracy": 0.9758761206193969,
+    "test_macro_f1": 0.9759623056555343,
+    "test_loss": 0.16624837376134805,
+    "last_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\last_model.pt",
+    "history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\history.csv",
+    "batch_history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\batch_history.csv",
+    "config_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\config.json",
+    "environment_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\environment.json",
+    "dataset_info_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\dataset_info.json",
+    "model_summary_txt": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\model_summary.txt",
+    "training_log": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\training.log",
+    "val_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\val_metrics.json",
+    "test_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\test_metrics.json",
+    "plots_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots",
+    "plot_files": [
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots\\loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots\\accuracy.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots\\macro_f1.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots\\learning_rate.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots\\epoch_time.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots\\batch_loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots\\val_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots\\test_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots\\test_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots\\val_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots\\class_distribution.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_02\\plots\\training_dashboard.png"
+    ],
+    "epochs_run": 82,
+    "early_stopped": true,
+    "duration_sec": 224.23508524894714,
+    "end_time": "2026-11-23 22:10:58"
+  },
+  {
+    "timestamp": "2026-11-23 22:10:59",
+    "target_column": "油分标签",
+    "run_name": "run_03",
+    "run_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03",
+    "status": "completed",
+    "best_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\best_model.pt",
+    "error": "",
+    "best_epoch": 67,
+    "best_metric_name": "val_macro_f1",
+    "best_metric_value": 0.9693640058807071,
+    "best_val_metrics": {
+      "accuracy": 0.9693989071038251,
+      "micro_precision": 0.9693989071038251,
+      "micro_recall": 0.9693989071038251,
+      "micro_f1": 0.9693989071038251,
+      "macro_precision": 0.9694351043809527,
+      "macro_recall": 0.9693306235101901,
+      "macro_f1": 0.9693640058807071,
+      "weighted_f1": 0.9694177336970283,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9886735464384596,
+          "recall": 0.9844611528822055,
+          "f1": 0.9865628531960317,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9648267008985879,
+          "recall": 0.9569646040234275,
+          "f1": 0.9608795704423421,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9548050658058108,
+          "recall": 0.9665661136249372,
+          "f1": 0.9606495940037477,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3928,
+          19,
+          43
+        ],
+        [
+          30,
+          3758,
+          139
+        ],
+        [
+          15,
+          118,
+          3845
+        ]
+      ],
+      "loss": 0.22995205098788946
+    },
+    "final_val_metrics": {
+      "accuracy": 0.9693989071038251,
+      "micro_precision": 0.9693989071038251,
+      "micro_recall": 0.9693989071038251,
+      "micro_f1": 0.9693989071038251,
+      "macro_precision": 0.9694351043809527,
+      "macro_recall": 0.9693306235101901,
+      "macro_f1": 0.9693640058807071,
+      "weighted_f1": 0.9694177336970283,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9886735464384596,
+          "recall": 0.9844611528822055,
+          "f1": 0.9865628531960317,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9648267008985879,
+          "recall": 0.9569646040234275,
+          "f1": 0.9608795704423421,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9548050658058108,
+          "recall": 0.9665661136249372,
+          "f1": 0.9606495940037477,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3928,
+          19,
+          43
+        ],
+        [
+          30,
+          3758,
+          139
+        ],
+        [
+          15,
+          118,
+          3845
+        ]
+      ],
+      "loss": 0.22995205098788946
+    },
+    "test_metrics": {
+      "accuracy": 0.9750611246943766,
+      "micro_precision": 0.9750611246943766,
+      "micro_recall": 0.9750611246943766,
+      "micro_f1": 0.9750611246943766,
+      "macro_precision": 0.9751931919929097,
+      "macro_recall": 0.9751586830018203,
+      "macro_f1": 0.9751702540291113,
+      "weighted_f1": 0.9750763195194091,
+      "support": 6135,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9915380786460926,
+          "recall": 0.9880952380952381,
+          "f1": 0.9898136645962733,
+          "support": 2016
+        },
+        {
+          "class": "有",
+          "precision": 0.971042471042471,
+          "recall": 0.9677729677729677,
+          "f1": 0.9694049626596001,
+          "support": 2079
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9629990262901655,
+          "recall": 0.9696078431372549,
+          "f1": 0.9662921348314606,
+          "support": 2040
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1992,
+          5,
+          19
+        ],
+        [
+          10,
+          2012,
+          57
+        ],
+        [
+          7,
+          55,
+          1978
+        ]
+      ],
+      "loss": 0.17506307753102024
+    },
+    "best_val_accuracy": 0.9693989071038251,
+    "best_val_macro_f1": 0.9693640058807071,
+    "test_accuracy": 0.9750611246943766,
+    "test_macro_f1": 0.9751702540291113,
+    "test_loss": 0.17506307753102024,
+    "last_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\last_model.pt",
+    "history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\history.csv",
+    "batch_history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\batch_history.csv",
+    "config_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\config.json",
+    "environment_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\environment.json",
+    "dataset_info_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\dataset_info.json",
+    "model_summary_txt": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\model_summary.txt",
+    "training_log": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\training.log",
+    "val_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\val_metrics.json",
+    "test_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\test_metrics.json",
+    "plots_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots",
+    "plot_files": [
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots\\loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots\\accuracy.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots\\macro_f1.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots\\learning_rate.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots\\epoch_time.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots\\batch_loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots\\val_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots\\test_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots\\test_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots\\val_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots\\class_distribution.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_03\\plots\\training_dashboard.png"
+    ],
+    "epochs_run": 87,
+    "early_stopped": true,
+    "duration_sec": 227.16587591171265,
+    "end_time": "2026-11-23 22:14:46"
+  },
+  {
+    "timestamp": "2026-11-23 22:14:48",
+    "target_column": "油分标签",
+    "run_name": "run_04",
+    "run_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04",
+    "status": "completed",
+    "best_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\best_model.pt",
+    "error": "",
+    "best_epoch": 30,
+    "best_metric_name": "val_macro_f1",
+    "best_metric_value": 0.9691728764954229,
+    "best_val_metrics": {
+      "accuracy": 0.9692307692307692,
+      "micro_precision": 0.9692307692307692,
+      "micro_recall": 0.9692307692307692,
+      "micro_f1": 0.9692307692307692,
+      "macro_precision": 0.9692069568480494,
+      "macro_recall": 0.9691625310820356,
+      "macro_f1": 0.9691728764954229,
+      "weighted_f1": 0.9692198326872288,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9822544363909023,
+          "recall": 0.9849624060150376,
+          "f1": 0.9836065573770493,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9663152481357675,
+          "recall": 0.9569646040234275,
+          "f1": 0.9616171954964176,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9590511860174782,
+          "recall": 0.965560583207642,
+          "f1": 0.9622948766128023,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3930,
+          32,
+          28
+        ],
+        [
+          33,
+          3758,
+          136
+        ],
+        [
+          38,
+          99,
+          3841
+        ]
+      ],
+      "loss": 0.16007871308863889
+    },
+    "final_val_metrics": {
+      "accuracy": 0.9692307692307692,
+      "micro_precision": 0.9692307692307692,
+      "micro_recall": 0.9692307692307692,
+      "micro_f1": 0.9692307692307692,
+      "macro_precision": 0.9692069568480494,
+      "macro_recall": 0.9691625310820356,
+      "macro_f1": 0.9691728764954229,
+      "weighted_f1": 0.9692198326872288,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9822544363909023,
+          "recall": 0.9849624060150376,
+          "f1": 0.9836065573770493,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9663152481357675,
+          "recall": 0.9569646040234275,
+          "f1": 0.9616171954964176,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9590511860174782,
+          "recall": 0.965560583207642,
+          "f1": 0.9622948766128023,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3930,
+          32,
+          28
+        ],
+        [
+          33,
+          3758,
+          136
+        ],
+        [
+          38,
+          99,
+          3841
+        ]
+      ],
+      "loss": 0.16007871308863889
+    },
+    "test_metrics": {
+      "accuracy": 0.9698451507742462,
+      "micro_precision": 0.9698451507742462,
+      "micro_recall": 0.9698451507742462,
+      "micro_f1": 0.9698451507742462,
+      "macro_precision": 0.9699058140097536,
+      "macro_recall": 0.9699823279480143,
+      "macro_f1": 0.9699325256899316,
+      "weighted_f1": 0.9698325668998098,
+      "support": 6135,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.982707509881423,
+          "recall": 0.9866071428571429,
+          "f1": 0.9846534653465348,
+          "support": 2016
+        },
+        {
+          "class": "有",
+          "precision": 0.9679456046624575,
+          "recall": 0.9586339586339586,
+          "f1": 0.9632672788786854,
+          "support": 2079
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9590643274853801,
+          "recall": 0.9647058823529412,
+          "f1": 0.9618768328445748,
+          "support": 2040
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1989,
+          14,
+          13
+        ],
+        [
+          15,
+          1993,
+          71
+        ],
+        [
+          20,
+          52,
+          1968
+        ]
+      ],
+      "loss": 0.1331530692014834
+    },
+    "best_val_accuracy": 0.9692307692307692,
+    "best_val_macro_f1": 0.9691728764954229,
+    "test_accuracy": 0.9698451507742462,
+    "test_macro_f1": 0.9699325256899316,
+    "test_loss": 0.1331530692014834,
+    "last_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\last_model.pt",
+    "history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\history.csv",
+    "batch_history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\batch_history.csv",
+    "config_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\config.json",
+    "environment_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\environment.json",
+    "dataset_info_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\dataset_info.json",
+    "model_summary_txt": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\model_summary.txt",
+    "training_log": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\training.log",
+    "val_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\val_metrics.json",
+    "test_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\test_metrics.json",
+    "plots_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots",
+    "plot_files": [
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots\\loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots\\accuracy.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots\\macro_f1.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots\\learning_rate.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots\\epoch_time.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots\\batch_loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots\\val_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots\\test_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots\\test_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots\\val_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots\\class_distribution.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_04\\plots\\training_dashboard.png"
+    ],
+    "epochs_run": 50,
+    "early_stopped": true,
+    "duration_sec": 141.92877960205078,
+    "end_time": "2026-11-23 22:17:09"
+  },
+  {
+    "timestamp": "2026-11-23 22:17:11",
+    "target_column": "油分标签",
+    "run_name": "run_05",
+    "run_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05",
+    "status": "completed",
+    "best_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\best_model.pt",
+    "error": "",
+    "best_epoch": 47,
+    "best_metric_name": "val_macro_f1",
+    "best_metric_value": 0.9698830246351694,
+    "best_val_metrics": {
+      "accuracy": 0.9699033207229929,
+      "micro_precision": 0.9699033207229929,
+      "micro_recall": 0.9699033207229929,
+      "micro_f1": 0.9699033207229929,
+      "macro_precision": 0.9700979166790787,
+      "macro_recall": 0.9698196654853001,
+      "macro_f1": 0.9698830246351694,
+      "weighted_f1": 0.9699341490431941,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9899040888440181,
+          "recall": 0.9829573934837093,
+          "f1": 0.9864185110663983,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9704510108864697,
+          "recall": 0.9533995416348358,
+          "f1": 0.961849710982659,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9499386503067485,
+          "recall": 0.9731020613373554,
+          "f1": 0.9613808518564511,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3922,
+          22,
+          46
+        ],
+        [
+          25,
+          3744,
+          158
+        ],
+        [
+          15,
+          92,
+          3871
+        ]
+      ],
+      "loss": 0.19031477949984088
+    },
+    "final_val_metrics": {
+      "accuracy": 0.9699033207229929,
+      "micro_precision": 0.9699033207229929,
+      "micro_recall": 0.9699033207229929,
+      "micro_f1": 0.9699033207229929,
+      "macro_precision": 0.9700979166790787,
+      "macro_recall": 0.9698196654853001,
+      "macro_f1": 0.9698830246351694,
+      "weighted_f1": 0.9699341490431941,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9899040888440181,
+          "recall": 0.9829573934837093,
+          "f1": 0.9864185110663983,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9704510108864697,
+          "recall": 0.9533995416348358,
+          "f1": 0.961849710982659,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9499386503067485,
+          "recall": 0.9731020613373554,
+          "f1": 0.9613808518564511,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3922,
+          22,
+          46
+        ],
+        [
+          25,
+          3744,
+          158
+        ],
+        [
+          15,
+          92,
+          3871
+        ]
+      ],
+      "loss": 0.19031477949984088
+    },
+    "test_metrics": {
+      "accuracy": 0.9721271393643032,
+      "micro_precision": 0.9721271393643032,
+      "micro_recall": 0.9721271393643032,
+      "micro_f1": 0.9721271393643032,
+      "macro_precision": 0.972307300323811,
+      "macro_recall": 0.972234836695621,
+      "macro_f1": 0.9722484661735754,
+      "weighted_f1": 0.9721504363320379,
+      "support": 6135,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9895157264103844,
+          "recall": 0.9831349206349206,
+          "f1": 0.9863150037322717,
+          "support": 2016
+        },
+        {
+          "class": "有",
+          "precision": 0.9689922480620154,
+          "recall": 0.962000962000962,
+          "f1": 0.9654839488293506,
+          "support": 2079
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9584139264990329,
+          "recall": 0.9715686274509804,
+          "f1": 0.9649464459591042,
+          "support": 2040
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1982,
+          14,
+          20
+        ],
+        [
+          13,
+          2000,
+          66
+        ],
+        [
+          8,
+          50,
+          1982
+        ]
+      ],
+      "loss": 0.17362155186129277
+    },
+    "best_val_accuracy": 0.9699033207229929,
+    "best_val_macro_f1": 0.9698830246351694,
+    "test_accuracy": 0.9721271393643032,
+    "test_macro_f1": 0.9722484661735754,
+    "test_loss": 0.17362155186129277,
+    "last_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\last_model.pt",
+    "history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\history.csv",
+    "batch_history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\batch_history.csv",
+    "config_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\config.json",
+    "environment_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\environment.json",
+    "dataset_info_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\dataset_info.json",
+    "model_summary_txt": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\model_summary.txt",
+    "training_log": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\training.log",
+    "val_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\val_metrics.json",
+    "test_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\test_metrics.json",
+    "plots_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots",
+    "plot_files": [
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots\\loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots\\accuracy.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots\\macro_f1.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots\\learning_rate.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots\\epoch_time.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots\\batch_loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots\\val_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots\\test_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots\\test_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots\\val_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots\\class_distribution.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_05\\plots\\training_dashboard.png"
+    ],
+    "epochs_run": 67,
+    "early_stopped": true,
+    "duration_sec": 175.80092787742615,
+    "end_time": "2026-11-23 22:20:07"
+  },
+  {
+    "timestamp": "2026-11-23 22:20:08",
+    "target_column": "油分标签",
+    "run_name": "run_06",
+    "run_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06",
+    "status": "completed",
+    "best_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\best_model.pt",
+    "error": "",
+    "best_epoch": 56,
+    "best_metric_name": "val_macro_f1",
+    "best_metric_value": 0.9697566239888759,
+    "best_val_metrics": {
+      "accuracy": 0.9698192517864649,
+      "micro_precision": 0.9698192517864649,
+      "micro_recall": 0.9698192517864649,
+      "micro_f1": 0.9698192517864649,
+      "macro_precision": 0.9697873817689363,
+      "macro_recall": 0.9697462381672909,
+      "macro_f1": 0.9697566239888759,
+      "weighted_f1": 0.9698110893940105,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9852352352352353,
+          "recall": 0.9867167919799499,
+          "f1": 0.9859754570498372,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9650655021834061,
+          "recall": 0.9567099567099567,
+          "f1": 0.9608695652173913,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9590614078881677,
+          "recall": 0.9658119658119658,
+          "f1": 0.9624248496993988,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3937,
+          24,
+          29
+        ],
+        [
+          35,
+          3757,
+          135
+        ],
+        [
+          24,
+          112,
+          3842
+        ]
+      ],
+      "loss": 0.2031130993614281
+    },
+    "final_val_metrics": {
+      "accuracy": 0.9698192517864649,
+      "micro_precision": 0.9698192517864649,
+      "micro_recall": 0.9698192517864649,
+      "micro_f1": 0.9698192517864649,
+      "macro_precision": 0.9697873817689363,
+      "macro_recall": 0.9697462381672909,
+      "macro_f1": 0.9697566239888759,
+      "weighted_f1": 0.9698110893940105,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9852352352352353,
+          "recall": 0.9867167919799499,
+          "f1": 0.9859754570498372,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9650655021834061,
+          "recall": 0.9567099567099567,
+          "f1": 0.9608695652173913,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9590614078881677,
+          "recall": 0.9658119658119658,
+          "f1": 0.9624248496993988,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3937,
+          24,
+          29
+        ],
+        [
+          35,
+          3757,
+          135
+        ],
+        [
+          24,
+          112,
+          3842
+        ]
+      ],
+      "loss": 0.2031130993614281
+    },
+    "test_metrics": {
+      "accuracy": 0.9706601466992665,
+      "micro_precision": 0.9706601466992665,
+      "micro_recall": 0.9706601466992665,
+      "micro_f1": 0.9706601466992665,
+      "macro_precision": 0.9706971394843921,
+      "macro_recall": 0.9707834059549746,
+      "macro_f1": 0.9707344283049474,
+      "weighted_f1": 0.970633530195056,
+      "support": 6135,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9827586206896551,
+          "recall": 0.9895833333333334,
+          "f1": 0.986159169550173,
+          "support": 2016
+        },
+        {
+          "class": "有",
+          "precision": 0.9657501205981669,
+          "recall": 0.9629629629629629,
+          "f1": 0.964354527938343,
+          "support": 2079
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9635826771653543,
+          "recall": 0.9598039215686275,
+          "f1": 0.9616895874263262,
+          "support": 2040
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1995,
+          8,
+          13
+        ],
+        [
+          16,
+          2002,
+          61
+        ],
+        [
+          19,
+          63,
+          1958
+        ]
+      ],
+      "loss": 0.18252635347765447
+    },
+    "best_val_accuracy": 0.9698192517864649,
+    "best_val_macro_f1": 0.9697566239888759,
+    "test_accuracy": 0.9706601466992665,
+    "test_macro_f1": 0.9707344283049474,
+    "test_loss": 0.18252635347765447,
+    "last_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\last_model.pt",
+    "history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\history.csv",
+    "batch_history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\batch_history.csv",
+    "config_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\config.json",
+    "environment_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\environment.json",
+    "dataset_info_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\dataset_info.json",
+    "model_summary_txt": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\model_summary.txt",
+    "training_log": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\training.log",
+    "val_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\val_metrics.json",
+    "test_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\test_metrics.json",
+    "plots_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots",
+    "plot_files": [
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots\\loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots\\accuracy.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots\\macro_f1.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots\\learning_rate.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots\\epoch_time.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots\\batch_loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots\\val_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots\\test_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots\\test_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots\\val_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots\\class_distribution.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_06\\plots\\training_dashboard.png"
+    ],
+    "epochs_run": 76,
+    "early_stopped": true,
+    "duration_sec": 194.79889631271362,
+    "end_time": "2026-11-23 22:23:23"
+  },
+  {
+    "timestamp": "2026-11-23 22:23:24",
+    "target_column": "油分标签",
+    "run_name": "run_07",
+    "run_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07",
+    "status": "completed",
+    "best_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\best_model.pt",
+    "error": "",
+    "best_epoch": 77,
+    "best_metric_name": "val_macro_f1",
+    "best_metric_value": 0.9701817116172973,
+    "best_val_metrics": {
+      "accuracy": 0.9702395964691046,
+      "micro_precision": 0.9702395964691046,
+      "micro_recall": 0.9702395964691046,
+      "micro_f1": 0.9702395964691046,
+      "macro_precision": 0.9702884232160852,
+      "macro_recall": 0.9701548308359453,
+      "macro_f1": 0.9701817116172973,
+      "weighted_f1": 0.9702316781479671,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9847347347347347,
+          "recall": 0.9862155388471178,
+          "f1": 0.9854745805159029,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9702226825479027,
+          "recall": 0.9541634835752483,
+          "f1": 0.9621260752343048,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.955907852365618,
+          "recall": 0.9700854700854701,
+          "f1": 0.9629444791016842,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3935,
+          24,
+          31
+        ],
+        [
+          33,
+          3747,
+          147
+        ],
+        [
+          28,
+          91,
+          3859
+        ]
+      ],
+      "loss": 0.22641200871841402
+    },
+    "final_val_metrics": {
+      "accuracy": 0.9702395964691046,
+      "micro_precision": 0.9702395964691046,
+      "micro_recall": 0.9702395964691046,
+      "micro_f1": 0.9702395964691046,
+      "macro_precision": 0.9702884232160852,
+      "macro_recall": 0.9701548308359453,
+      "macro_f1": 0.9701817116172973,
+      "weighted_f1": 0.9702316781479671,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9847347347347347,
+          "recall": 0.9862155388471178,
+          "f1": 0.9854745805159029,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9702226825479027,
+          "recall": 0.9541634835752483,
+          "f1": 0.9621260752343048,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.955907852365618,
+          "recall": 0.9700854700854701,
+          "f1": 0.9629444791016842,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3935,
+          24,
+          31
+        ],
+        [
+          33,
+          3747,
+          147
+        ],
+        [
+          28,
+          91,
+          3859
+        ]
+      ],
+      "loss": 0.22641200871841402
+    },
+    "test_metrics": {
+      "accuracy": 0.9713121434392828,
+      "micro_precision": 0.9713121434392828,
+      "micro_recall": 0.9713121434392828,
+      "micro_f1": 0.9713121434392828,
+      "macro_precision": 0.9713864927905704,
+      "macro_recall": 0.9714261546369389,
+      "macro_f1": 0.9714044972626596,
+      "weighted_f1": 0.9713061744491182,
+      "support": 6135,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9856435643564356,
+          "recall": 0.9875992063492064,
+          "f1": 0.9866204162537165,
+          "support": 2016
+        },
+        {
+          "class": "有",
+          "precision": 0.9671656204732013,
+          "recall": 0.9634439634439634,
+          "f1": 0.9653012048192771,
+          "support": 2079
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9613502935420744,
+          "recall": 0.9632352941176471,
+          "f1": 0.9622918707149855,
+          "support": 2040
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1991,
+          9,
+          16
+        ],
+        [
+          13,
+          2003,
+          63
+        ],
+        [
+          16,
+          59,
+          1965
+        ]
+      ],
+      "loss": 0.20987992411040637
+    },
+    "best_val_accuracy": 0.9702395964691046,
+    "best_val_macro_f1": 0.9701817116172973,
+    "test_accuracy": 0.9713121434392828,
+    "test_macro_f1": 0.9714044972626596,
+    "test_loss": 0.20987992411040637,
+    "last_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\last_model.pt",
+    "history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\history.csv",
+    "batch_history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\batch_history.csv",
+    "config_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\config.json",
+    "environment_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\environment.json",
+    "dataset_info_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\dataset_info.json",
+    "model_summary_txt": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\model_summary.txt",
+    "training_log": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\training.log",
+    "val_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\val_metrics.json",
+    "test_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\test_metrics.json",
+    "plots_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots",
+    "plot_files": [
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots\\loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots\\accuracy.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots\\macro_f1.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots\\learning_rate.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots\\epoch_time.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots\\batch_loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots\\val_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots\\test_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots\\test_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots\\val_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots\\class_distribution.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_07\\plots\\training_dashboard.png"
+    ],
+    "epochs_run": 97,
+    "early_stopped": true,
+    "duration_sec": 237.1405909061432,
+    "end_time": "2026-11-23 22:27:21"
+  },
+  {
+    "timestamp": "2026-11-23 22:27:22",
+    "target_column": "油分标签",
+    "run_name": "run_08",
+    "run_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08",
+    "status": "completed",
+    "best_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\best_model.pt",
+    "error": "",
+    "best_epoch": 26,
+    "best_metric_name": "val_macro_f1",
+    "best_metric_value": 0.9682850818523364,
+    "best_val_metrics": {
+      "accuracy": 0.9683060109289617,
+      "micro_precision": 0.9683060109289617,
+      "micro_recall": 0.9683060109289617,
+      "micro_f1": 0.9683060109289617,
+      "macro_precision": 0.9683399581740324,
+      "macro_recall": 0.9682556292463413,
+      "macro_f1": 0.9682850818523364,
+      "weighted_f1": 0.9683345723189428,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9873737373737373,
+          "recall": 0.9799498746867168,
+          "f1": 0.9836477987421383,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9614599285349669,
+          "recall": 0.9592564298446652,
+          "f1": 0.9603569152326323,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9561862086133931,
+          "recall": 0.965560583207642,
+          "f1": 0.9608505315822389,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3910,
+          36,
+          44
+        ],
+        [
+          28,
+          3767,
+          132
+        ],
+        [
+          22,
+          115,
+          3841
+        ]
+      ],
+      "loss": 0.16214734354080299
+    },
+    "final_val_metrics": {
+      "accuracy": 0.9683060109289617,
+      "micro_precision": 0.9683060109289617,
+      "micro_recall": 0.9683060109289617,
+      "micro_f1": 0.9683060109289617,
+      "macro_precision": 0.9683399581740324,
+      "macro_recall": 0.9682556292463413,
+      "macro_f1": 0.9682850818523364,
+      "weighted_f1": 0.9683345723189428,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9873737373737373,
+          "recall": 0.9799498746867168,
+          "f1": 0.9836477987421383,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9614599285349669,
+          "recall": 0.9592564298446652,
+          "f1": 0.9603569152326323,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9561862086133931,
+          "recall": 0.965560583207642,
+          "f1": 0.9608505315822389,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3910,
+          36,
+          44
+        ],
+        [
+          28,
+          3767,
+          132
+        ],
+        [
+          22,
+          115,
+          3841
+        ]
+      ],
+      "loss": 0.16214734354080299
+    },
+    "test_metrics": {
+      "accuracy": 0.9722901385493072,
+      "micro_precision": 0.9722901385493072,
+      "micro_recall": 0.9722901385493072,
+      "micro_f1": 0.9722901385493072,
+      "macro_precision": 0.9724133316788118,
+      "macro_recall": 0.9723742443105189,
+      "macro_f1": 0.9723923866429013,
+      "weighted_f1": 0.972295031030006,
+      "support": 6135,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9870839542970691,
+          "recall": 0.9856150793650794,
+          "f1": 0.9863489699677339,
+          "support": 2016
+        },
+        {
+          "class": "有",
+          "precision": 0.964046021093001,
+          "recall": 0.9672919672919673,
+          "f1": 0.9656662665066027,
+          "support": 2079
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9661100196463654,
+          "recall": 0.9642156862745098,
+          "f1": 0.9651619234543669,
+          "support": 2040
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1987,
+          11,
+          18
+        ],
+        [
+          17,
+          2011,
+          51
+        ],
+        [
+          9,
+          64,
+          1967
+        ]
+      ],
+      "loss": 0.13039446189185908
+    },
+    "best_val_accuracy": 0.9683060109289617,
+    "best_val_macro_f1": 0.9682850818523364,
+    "test_accuracy": 0.9722901385493072,
+    "test_macro_f1": 0.9723923866429013,
+    "test_loss": 0.13039446189185908,
+    "last_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\last_model.pt",
+    "history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\history.csv",
+    "batch_history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\batch_history.csv",
+    "config_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\config.json",
+    "environment_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\environment.json",
+    "dataset_info_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\dataset_info.json",
+    "model_summary_txt": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\model_summary.txt",
+    "training_log": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\training.log",
+    "val_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\val_metrics.json",
+    "test_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\test_metrics.json",
+    "plots_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots",
+    "plot_files": [
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots\\loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots\\accuracy.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots\\macro_f1.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots\\learning_rate.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots\\epoch_time.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots\\batch_loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots\\val_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots\\test_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots\\test_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots\\val_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots\\class_distribution.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_08\\plots\\training_dashboard.png"
+    ],
+    "epochs_run": 46,
+    "early_stopped": true,
+    "duration_sec": 133.49396777153015,
+    "end_time": "2026-11-23 22:29:36"
+  },
+  {
+    "timestamp": "2026-11-23 22:29:37",
+    "target_column": "油分标签",
+    "run_name": "run_09",
+    "run_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09",
+    "status": "completed",
+    "best_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\best_model.pt",
+    "error": "",
+    "best_epoch": 78,
+    "best_metric_name": "val_macro_f1",
+    "best_metric_value": 0.970355567387902,
+    "best_val_metrics": {
+      "accuracy": 0.9704077343421605,
+      "micro_precision": 0.9704077343421605,
+      "micro_recall": 0.9704077343421605,
+      "micro_f1": 0.9704077343421605,
+      "macro_precision": 0.9704110488700574,
+      "macro_recall": 0.9703347220375084,
+      "macro_f1": 0.970355567387902,
+      "weighted_f1": 0.970406333542596,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9864729458917836,
+          "recall": 0.9869674185463659,
+          "f1": 0.9867201202706088,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9675675675675676,
+          "recall": 0.9572192513368984,
+          "f1": 0.9623655913978495,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9571926331508213,
+          "recall": 0.9668174962292609,
+          "f1": 0.9619809904952477,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3938,
+          18,
+          34
+        ],
+        [
+          30,
+          3759,
+          138
+        ],
+        [
+          24,
+          108,
+          3846
+        ]
+      ],
+      "loss": 0.23119694856772557
+    },
+    "final_val_metrics": {
+      "accuracy": 0.9704077343421605,
+      "micro_precision": 0.9704077343421605,
+      "micro_recall": 0.9704077343421605,
+      "micro_f1": 0.9704077343421605,
+      "macro_precision": 0.9704110488700574,
+      "macro_recall": 0.9703347220375084,
+      "macro_f1": 0.970355567387902,
+      "weighted_f1": 0.970406333542596,
+      "support": 11895,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9864729458917836,
+          "recall": 0.9869674185463659,
+          "f1": 0.9867201202706088,
+          "support": 3990
+        },
+        {
+          "class": "有",
+          "precision": 0.9675675675675676,
+          "recall": 0.9572192513368984,
+          "f1": 0.9623655913978495,
+          "support": 3927
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9571926331508213,
+          "recall": 0.9668174962292609,
+          "f1": 0.9619809904952477,
+          "support": 3978
+        }
+      ],
+      "confusion_matrix": [
+        [
+          3938,
+          18,
+          34
+        ],
+        [
+          30,
+          3759,
+          138
+        ],
+        [
+          24,
+          108,
+          3846
+        ]
+      ],
+      "loss": 0.23119694856772557
+    },
+    "test_metrics": {
+      "accuracy": 0.9735941320293399,
+      "micro_precision": 0.9735941320293399,
+      "micro_recall": 0.9735941320293399,
+      "micro_f1": 0.9735941320293399,
+      "macro_precision": 0.9737443245672184,
+      "macro_recall": 0.9737087259146083,
+      "macro_f1": 0.9737191108806499,
+      "weighted_f1": 0.9736086269283729,
+      "support": 6135,
+      "per_class": [
+        {
+          "class": "少",
+          "precision": 0.9910358565737052,
+          "recall": 0.9871031746031746,
+          "f1": 0.989065606361829,
+          "support": 2016
+        },
+        {
+          "class": "有",
+          "precision": 0.9676484789956543,
+          "recall": 0.963924963924964,
+          "f1": 0.9657831325301206,
+          "support": 2079
+        },
+        {
+          "class": "稍有",
+          "precision": 0.9625486381322957,
+          "recall": 0.9700980392156863,
+          "f1": 0.9663085937500001,
+          "support": 2040
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1990,
+          13,
+          13
+        ],
+        [
+          11,
+          2004,
+          64
+        ],
+        [
+          7,
+          54,
+          1979
+        ]
+      ],
+      "loss": 0.18544053606318572
+    },
+    "best_val_accuracy": 0.9704077343421605,
+    "best_val_macro_f1": 0.970355567387902,
+    "test_accuracy": 0.9735941320293399,
+    "test_macro_f1": 0.9737191108806499,
+    "test_loss": 0.18544053606318572,
+    "last_model": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\last_model.pt",
+    "history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\history.csv",
+    "batch_history_csv": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\batch_history.csv",
+    "config_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\config.json",
+    "environment_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\environment.json",
+    "dataset_info_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\dataset_info.json",
+    "model_summary_txt": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\model_summary.txt",
+    "training_log": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\training.log",
+    "val_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\val_metrics.json",
+    "test_metrics_json": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\test_metrics.json",
+    "plots_dir": "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots",
+    "plot_files": [
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots\\loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots\\accuracy.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots\\macro_f1.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots\\learning_rate.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots\\epoch_time.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots\\batch_loss.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots\\val_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots\\test_confusion_matrix.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots\\test_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots\\val_per_class_metrics.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots\\class_distribution.png",
+      "F:\\YMH\\审稿意见\\4_重复实验10次\\results\\油分标签\\run_09\\plots\\training_dashboard.png"
+    ],
+    "epochs_run": 98,
+    "early_stopped": true,
+    "duration_sec": 240.81113362312317,
+    "end_time": "2026-11-23 22:33:38"
+  }
+]
