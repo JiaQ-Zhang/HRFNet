@@ -108,20 +108,6 @@ The trained model weights are not committed to this repository. The best checkpo
 
 
 
-# Installation
-## Install Python
-
-Python 3.11.14 is recommended.
-
-[python](https://www.python.org)
-
-
-## Install dependent packages
-
-Install the required packages using:
-
-pip install -r requirements.txt
-
 
 
 
